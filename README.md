@@ -5,9 +5,9 @@
   </picture>
 </p>
 
-I build web and mobile products end to end: React and TypeScript on the front, Node.js and PostgreSQL on the back. Computer Engineering student and IT technician. I scope before I code, ship in stages, and leave systems documented and maintainable.
+I build web and mobile products end to end: React, Next.js and TypeScript on the front, Node.js and PostgreSQL on the back. Computer Engineering student and IT technician. I scope before I code, ship in stages, and leave systems documented and maintainable.
 
-`Open to full-stack and frontend roles`
+`Open to full-stack roles`
 
 ---
 
